@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-09-12T10:33:02.969Z",
+  "lastUpdated": "2026-09-21T08:54:41.306Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -3535,6 +3535,24 @@
               "runtime": "N/A",
               "memory": "N/A",
               "githubPath": "LeetCode/Array/Majority Element II/"
+            }
+          }
+        },
+        "unique-number-of-occurrences": {
+          "questionId": "1207",
+          "title": "Unique Number of Occurrences",
+          "titleSlug": "unique-number-of-occurrences",
+          "difficulty": "Easy",
+          "tags": [
+            "Array",
+            "Hash Table"
+          ],
+          "solutions": {
+            "12345class solution {    public boolean uniqueoccurrences(int[] arr) {            }}": {
+              "syncedAt": 1789980881306,
+              "runtime": "N/A",
+              "memory": "N/A",
+              "githubPath": "LeetCode/Array/Unique Number of Occurrences/"
             }
           }
         }
