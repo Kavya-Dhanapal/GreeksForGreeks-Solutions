@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-09-21T08:54:41.306Z",
+  "lastUpdated": "2026-09-25T10:24:12.585Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -3553,6 +3553,23 @@
               "runtime": "N/A",
               "memory": "N/A",
               "githubPath": "LeetCode/Array/Unique Number of Occurrences/"
+            }
+          }
+        },
+        "delete-duplicate-emails": {
+          "questionId": "196",
+          "title": "Delete Duplicate Emails",
+          "titleSlug": "delete-duplicate-emails",
+          "difficulty": "Easy",
+          "tags": [
+            "Database"
+          ],
+          "solutions": {
+            "12# write your mysql query statement below": {
+              "syncedAt": 1790331852585,
+              "runtime": "N/A",
+              "memory": "N/A",
+              "githubPath": "LeetCode/Database/Delete Duplicate Emails/"
             }
           }
         }
